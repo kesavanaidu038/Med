@@ -1,0 +1,7 @@
+{
+  "name": "Remix: MedXtract AI",
+  "description": "AN AI POWERED CLINICAL SAFETY ENGINE  USES OCR,NER --ENSURING ACCURATE BRAND MAPPING AND PREVENTING MEDICAL ERRORS",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
